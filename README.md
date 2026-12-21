@@ -2,6 +2,17 @@
 
 **Turn your PC into a console.** RELAUNCH puts your games and music in one smooth, full-screen home that you can drive with a controller, keyboard or mouse.
 
+## Setup
+1. Download [RELAUNCH-Setup.zip](https://github.com/Paganiiii/RELAUNCHER-2.0/blob/main/RELAUNCH-Setup.exe) and unzip it.
+2. Run `RELAUNCH-Setup.exe` and click **Install**.
+3. When the ring turns green, click **Launch**.
+
+RELAUNCH is installed in **Documents\Relauncher**. Next time, just double-click `RELAUNCHER.exe` in that folder. You don't need Setup again unless you want to update.
+
+**Windows warning:** the installer isn't code-signed, so Windows may show "Windows protected your PC". If you downloaded it from this page, click **More info**, then **Run anyway**.
+
+**Requires:** 64-bit Windows 10 or 11 with Microsoft Edge WebView2.
+
 ## Features
 - **Game library:** add program files or Steam and Epic links, pick cover art, mark favorites and see play time.
 - **Quick menu:** control music and your microphone, take screenshots and turn off your game without digging through Windows.
