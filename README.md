@@ -19,4 +19,4 @@
 4. Press **+** to add your games and music.
 
 ## What's new
-See [PATCHNOTES.md](PATCHNOTES.md).
+See the new RELAUNCHER 3.0 (https://github.com/Paganiiii/RELAUNCHER-2.0/releases/tag/UPDATE)
