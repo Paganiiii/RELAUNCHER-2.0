@@ -1,64 +1,33 @@
-RELAUNCH - README
-=================
+# RELAUNCH
 
-WHAT IT IS
-RELAUNCH is a game launcher with a PlayStation 5-style interface. It keeps all
-your games in one place: normal programs, plus Steam and Epic games through
-their launcher links.
+**Turn your PC into a console.** RELAUNCH puts your games and music in one smooth, full-screen home that you can drive with a controller, keyboard or mouse.
 
-GETTING STARTED
-1. Extract RELAUNCH.zip and run RELAUNCH.exe.
-2. If Windows SmartScreen warns you, click "More info", then "Run anyway".
-   The warning appears because the file is unsigned.
-3. It needs Microsoft Edge WebView2, which is already installed on most
-   Windows 10 and 11 PCs.
-4. On the first run, create a profile: enter a name, pick an avatar and colour,
-   and optionally set a 4-digit PIN. After that it signs you in automatically,
-   unless your profile has a PIN.
+![RELAUNCH main menu](screenshots/main-menu.png)
 
-ADDING GAMES
-- Press N, or click the + button.
-- Program file: browse to the game's .exe. You can add launch options such as
-  -windowed.
-- Launcher link:
-    Steam: steam://rungameid/APPID
-    Epic:  com.epicgames.launcher://apps/NAME?action=launch&silent=true
-- You can also add a cover image.
-- You can drag a game's .exe onto the window to start adding it.
+## Features
+- **Game library:** add program files or Steam and Epic links, pick cover art, mark favorites and see play time.
+- **Quick menu:** control music and your microphone, take screenshots and turn off your game without digging through Windows.
+- **Music player:** your own songs, with favorites, recently played and a now-playing overlay.
+- **Profiles:** avatars, colours, banners and an optional PIN for each player.
+- **Controller support:** navigate the launcher from the couch and test your controller for stick drift.
+- **FPS booster:** while a game runs, sets high-performance power, the fast GPU and raised priority (program files only).
 
-CONTROLS
-Action          Keyboard        Gamepad
---------------  --------------  -------------------
-Move            Arrow keys      D-pad or left stick
-Select / Play   Enter           A
-Back            Esc             B
-Favorite        F               X
-Search          /               Y
-Change sort     O               Select
-Switch tab      Q / E           LB / RB
-Settings        S               Start
-Add game        N               -
-Remove game     Delete          -
-Fullscreen      F11             -
+## Screenshots
+*Shown with sample games and music.*
 
-The mouse works too: click a tile to focus it, click it again to launch. The
-scroll wheel moves along the shelf.
+| Music | Create a profile |
+| --- | --- |
+| ![Music player](screenshots/music.png) | ![New profile](screenshots/profile-create.png) |
 
-SETTINGS
-- Users:   edit your profile, switch user, add or remove users, auto sign-in.
-- Sound:   sound effects, volume, startup chime.
-- Look:    accent colour, animated background, game colour tint, tile size,
-           reduce motion, 24-hour clock, fullscreen.
-- Library: default sort, start tab, play time display, confirm before removing.
-- Controls: key list and whether a controller is detected.
+![Profile page](screenshots/profile.png)
 
-GOOD TO KNOW
-- Profiles and settings are saved in the app's WebView2 data (browser cookies),
-  not in a file you can see. If you clear WebView2 data, they reset.
-- Your game library is stored by the original launcher, so it carries over
-  from the old version.
-- The PIN is a casual lock. It keeps out family and friends, but it is not
-  real security.
-- The window title and taskbar icon are unchanged from the original.
-- The EXE itself could not be run during development, only the interface in a
-  test browser. If something looks or behaves wrong, report what you see.
+## Getting started
+**Requires:** 64-bit Windows 10 or 11 with Microsoft Edge WebView2.
+
+1. Download the latest version from **Releases**.
+2. Run the `.exe`.
+3. Create your profile.
+4. Press **+** to add your games and music.
+
+## What's new
+See [PATCHNOTES.md](PATCHNOTES.md).
