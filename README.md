@@ -18,5 +18,6 @@
 3. Create your profile.
 4. Press **+** to add your games and music.
 
-## What's new
-See the new RELAUNCHER 3.0 (https://github.com/Paganiiii/RELAUNCHER-2.0/releases/tag/UPDATE)
+<img width="1920" height="1200" alt="preview2" src="https://github.com/user-attachments/assets/92ac2bb4-4de7-4d27-8c37-f4686cab95a8" />
+<img width="1920" height="1080" alt="preview3" src="https://github.com/user-attachments/assets/7aedd643-b5e8-4a26-876c-add218e66f59" />
+<img width="1894" height="599" alt="preview4" src="https://github.com/user-attachments/assets/5da39153-e375-40f6-ac52-bde24ad5edc0" />
