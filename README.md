@@ -31,6 +31,7 @@ RELAUNCH is installed in **Documents\Relauncher**. Next time, just double-click 
 ## Controls
 | Action | Keyboard | Xbox | PlayStation |
 | --- | --- | --- | --- |
+| **Quick menu** | F3 | Xbox button | PlayStation button |
 | Move | Arrow keys | D-pad / left stick | D-pad / left stick |
 | Select | Enter | A | Cross |
 | Back | Esc | B | Circle |
@@ -42,7 +43,6 @@ RELAUNCH is installed in **Documents\Relauncher**. Next time, just double-click 
 | Top bar | | LT | L2 |
 | Music player | M | RT | R2 |
 | Add game | N | | |
-| Fullscreen | F11 | | |
 
 <img width="1920" height="1200" alt="preview2" src="https://github.com/user-attachments/assets/92ac2bb4-4de7-4d27-8c37-f4686cab95a8" />
 <img width="1920" height="1080" alt="preview3" src="https://github.com/user-attachments/assets/7aedd643-b5e8-4a26-876c-add218e66f59" />
