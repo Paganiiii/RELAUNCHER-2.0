@@ -24,10 +24,25 @@ RELAUNCH is installed in **Documents\Relauncher**. Next time, just double-click 
 ## Getting started
 **Requires:** 64-bit Windows 10 or 11 with Microsoft Edge WebView2.
 
-1. Download the latest version from **Releases**.
-2. Run the `.exe`.
-3. Create your profile.
-4. Press **+** to add your games and music.
+1. Run the `.exe`.
+2. Create your profile.
+3. Press **+** to add your games and music.
+
+## Controls
+| Action | Keyboard | Xbox | PlayStation |
+| --- | --- | --- | --- |
+| Move | Arrow keys | D-pad / left stick | D-pad / left stick |
+| Select | Enter | A | Cross |
+| Back | Esc | B | Circle |
+| Favorite | F | X | Square |
+| Search | / | Y | Triangle |
+| Sort | O | | |
+| Settings | S | Menu | Options |
+| Switch tab | Q / E | LB / RB | L1 / R1 |
+| Top bar | | LT | L2 |
+| Music player | M | RT | R2 |
+| Add game | N | | |
+| Fullscreen | F11 | | |
 
 <img width="1920" height="1200" alt="preview2" src="https://github.com/user-attachments/assets/92ac2bb4-4de7-4d27-8c37-f4686cab95a8" />
 <img width="1920" height="1080" alt="preview3" src="https://github.com/user-attachments/assets/7aedd643-b5e8-4a26-876c-add218e66f59" />
